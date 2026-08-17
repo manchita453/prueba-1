@@ -1,8 +1,9 @@
-﻿{
+{
   "name": "fraymartinnuevo",
-  "productName": "fraymartinnuevo",
+  "productName": "FrayMartinNuevo",
   "version": "1.0.0",
-  "description": "fraymartinnuevo para macOS",
+  "description": "Fray Martin Nuevo para macOS",
+  "author": "Software Psicologia",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
