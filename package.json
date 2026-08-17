@@ -1,0 +1,26 @@
+﻿{
+  "name": "fraymartinnuevo",
+  "productName": "fraymartinnuevo",
+  "version": "1.0.0",
+  "description": "fraymartinnuevo para macOS",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:mac": "electron-builder --mac dmg --universal"
+  },
+  "build": {
+    "appId": "com.psicologia.fraymartinnuevo",
+    "mac": {
+      "category": "public.app-category.business",
+      "target": ["dmg"]
+    },
+    "files": ["main.js", "resources/**"]
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "electron": "^29.1.0",
+    "electron-builder": "^24.13.3"
+  }
+}
