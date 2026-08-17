@@ -7,7 +7,7 @@
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "build:mac": "electron-builder --mac dmg --universal -c.publish=never"
+    "build:mac": "electron-builder --mac dmg --universal -p never"
   },
   "build": {
     "appId": "com.psicologia.fraymartinnuevo",
